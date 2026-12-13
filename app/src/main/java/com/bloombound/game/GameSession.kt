@@ -41,14 +41,12 @@ data class GameSession(
 
     companion object {
         fun create(level: LevelData): GameSession {
-            val flowers = level.flowers.mapIndexed { idx, spec ->
-                Flower.create(
+            val flowers = level.flowers.map { spec ->
+                Flower(
                     coord = spec.coord,
-                    levelId = level.id,
-                    index = idx,
-                    requiredGroupSize = spec.requiredGroupSize,
                     spanCols = spec.spanCols,
-                    spanRows = spec.spanRows
+                    spanRows = spec.spanRows,
+                    requiredGroupSize = spec.requiredGroupSize
                 )
             }
             val dewdrops = level.dewdrops.map { spec ->

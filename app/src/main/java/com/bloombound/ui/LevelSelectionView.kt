@@ -71,8 +71,8 @@ class LevelSelectionView(
         ChapterMeta(5, "Crystal Conservatory", "Levels 21–25", Color.parseColor("#86EFAC"))
     )
 
-    private val scrollView: ScrollView
-    private val mapCanvas: SagaMapCanvasView
+    private lateinit var scrollView: ScrollView
+    private lateinit var mapCanvas: SagaMapCanvasView
     private val subtitleView: TextView
     private val statsView: TextView
     private val chapterButtons = mutableListOf<Pair<Int, TextView>>()
@@ -271,6 +271,7 @@ class LevelSelectionView(
 
         private val dp = resources.displayMetrics.density
         private fun f(v: Int) = v * dp
+        private fun f(v: Float) = v * dp
 
         val totalMapHeightPx = f(2560).toInt()
         private val nodeRadius = f(22)

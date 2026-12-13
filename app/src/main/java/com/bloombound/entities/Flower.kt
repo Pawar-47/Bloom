@@ -56,4 +56,7 @@ data class Flower(
     val requiredGroupSize: Int? = null,
     val state: FlowerState = FlowerState.BUD,
     val bloomProgress: Float = 0f
-)
+) {
+    /** A Giant Blossom covers more than one garden tile. */
+    val isGiant: Boolean get() = spanCols > 1 || spanRows > 1
+}
