@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream_bg">#F4EFE2</color>
+    <color name="cream_panel">#FBF8F0</color>
+    <color name="cream_border">#DED4BF</color>
+    <color name="garden_green">#26653D</color>
+    <color name="garden_green_dark">#1B3724</color>
+    <color name="garden_green_soft">#4B6955</color>
+    <color name="vine_active">#348B50</color>
+    <color name="gold_star">#EBB238</color>
+    <color name="coral_warn">#B4473A</color>
+</resources>

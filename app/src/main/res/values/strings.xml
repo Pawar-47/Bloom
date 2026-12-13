@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bloombound</string>
+    <string name="tagline">Connect living vines through vibrant wildflowers and close loops for screen-clearing blossom waves.</string>
+    <string name="play">Play</string>
+    <string name="level_select">Select Level</string>
+    <string name="field_guide">Field Guide</string>
+    <string name="settings">Settings</string>
+    <string name="haptic_feedback">Haptic Feedback</string>
+    <string name="undo">Undo</string>
+    <string name="restart">Restart</string>
+    <string name="resume">Resume</string>
+    <string name="next_level">Next Level</string>
+    <string name="replay">Replay</string>
+    <string name="retry">Retry</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Bloombound" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/garden_green</item>
+        <item name="colorPrimaryDark">@color/garden_green_dark</item>
+        <item name="colorAccent">@color/vine_active</item>
+        <item name="android:windowBackground">@color/cream_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+</resources>
