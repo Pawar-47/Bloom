@@ -33,10 +33,10 @@ jobs:
           gradle-version: "8.7"
 
       - name: Run the unit tests
-        run: gradle --no-daemon --stacktrace testDebugUnitTest
+        run: gradle --no-daemon --console=plain --continue testDebugUnitTest
 
       - name: Build the debug APK
-        run: gradle --no-daemon --stacktrace assembleDebug
+        run: gradle --no-daemon --console=plain assembleDebug
 
       - name: Upload the APK
         uses: actions/upload-artifact@v4
